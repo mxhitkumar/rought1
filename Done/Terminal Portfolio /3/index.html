@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="terminal">
+        <div id="mainInfo">
+            <div>
+                <div class="inlineContainer">
+                    <pre>
+███╗░░░███╗░█████╗░██╗░░██╗██╗████████╗
+████╗░████║██╔══██╗██║░░██║██║╚══██╔══╝
+██╔████╔██║██║░░██║███████║██║░░░██║░░░
+██║╚██╔╝██║██║░░██║██╔══██║██║░░░██║░░░
+██║░╚═╝░██║╚█████╔╝██║░░██║██║░░░██║░░░
+╚═╝░░░░░╚═╝░╚════╝░╚═╝░░╚═╝╚═╝░░░╚═╝░░░</pre>
+
+                </div>
+                <br />
+                Welcome to my personal website!
+                <br />
+                <div id="helpCmdList"></div>
+            </div>
+        </div>
+        <div id="output"></div>
+        <div id="input" class="command-input">
+            <span id="prompt">
+                <span class="ownerTerminal"><b>mohit@profile</b></span><b>:~$</b>
+            </span>
+
+            <input type="text" id="cmd" oninput="showSuggestions()" onkeydown="handleKeyDown(event)" />
+        </div>
+
+        <div id="suggestions"></div>
+    </div>
+    <script src="script.js" ></script>
+</body>
+
+</html> 
